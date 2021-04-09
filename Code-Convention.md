@@ -8,7 +8,6 @@
 
 
 #### 예외 사항
-
 * 들여쓰기(indentation): space 2
 * 1행 최대 문자 수: 120
 * 예외 처리 규칙
@@ -22,3 +21,10 @@
 --max-line-length=120
 --ignore=E111,E114,E402,W503
 ```
+
+## 추가 규칙
+
+* 문자열 quote: "(double quote)
+  * 불가피한 경우가 아니라면 항상 " 사용
+* 변수를 string으로 변환할 때: f-string
+  * f-string이 .format보다 빠름
