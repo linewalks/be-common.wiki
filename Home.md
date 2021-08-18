@@ -25,6 +25,3 @@ Welcome to the be-common wiki!
 [[Accepted] python parameter가 많은 함수 호출 작성 방법](https://github.com/linewalks/be-common/wiki/%5BADR%5D%5BAccepted%5D-python-parameter%EA%B0%80-%EB%A7%8E%EC%9D%80-%ED%95%A8%EC%88%98-%ED%98%B8%EC%B6%9C-%EC%9E%91%EC%84%B1-%EB%B0%A9%EB%B2%95)
 
 [[Accepted] 프로젝트 폴더 구조 DB와 Schema](https://github.com/linewalks/be-common/wiki/%5BADR%5D%5BAccepted%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0---DB%EC%99%80-Schema)
-
-https://github.com/linewalks/be-common/wiki/test
-
