@@ -19,6 +19,7 @@ Welcome to the be-common wiki!
 
 ## ADRs
 * 최신이 위로
+
 [[Accepted] Api Gateway 규약 및 Nginx 서버 분리](https://github.com/linewalks/be-common/wiki/%5BADR%5D%5BAccepted%5D-API-Gateway-%EA%B7%9C%EC%95%BD-%EB%B0%8F-Nginx-server-%EB%B6%84%EB%A6%AC)
 
 [[Rejected] FastAPI 도입 논의](https://github.com/linewalks/be-common/wiki/%5BADR%7D%5BRejected%5D-FastAPI-%EB%8F%84%EC%9E%85-%EB%85%BC%EC%9D%98)
