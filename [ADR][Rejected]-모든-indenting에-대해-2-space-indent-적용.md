@@ -20,9 +20,9 @@ Rejected
     }
     
     def example_func(
-    	paramter1, # 4-space indent
-    	paramter2,
-    	paramter3
+        paramter1, # 4-space indent
+        paramter2,
+        paramter3
     ):
     ```
 
