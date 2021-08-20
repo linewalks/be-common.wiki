@@ -20,7 +20,7 @@ Welcome to the be-common wiki!
 ## ADRs
 * 최신이 위로
 
-[[ADR][Rejected] 모든 indenting에 대해 2 space indent 적용](https://github.com/linewalks/be-common/wiki/%5BADR%5D%5BRejected%5D-%EB%AA%A8%EB%93%A0-indenting%EC%97%90-%EB%8C%80%ED%95%B4-2-space-indent-%EC%A0%81%EC%9A%A9)
+[[Rejected] 모든 indenting에 대해 2 space indent 적용](https://github.com/linewalks/be-common/wiki/%5BADR%5D%5BRejected%5D-%EB%AA%A8%EB%93%A0-indenting%EC%97%90-%EB%8C%80%ED%95%B4-2-space-indent-%EC%A0%81%EC%9A%A9)
 
 [[Accepted] Api Gateway 규약 및 Nginx 서버 분리](https://github.com/linewalks/be-common/wiki/%5BADR%5D%5BAccepted%5D-API-Gateway-%EA%B7%9C%EC%95%BD-%EB%B0%8F-Nginx-server-%EB%B6%84%EB%A6%AC)
 
