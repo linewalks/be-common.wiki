@@ -1,5 +1,8 @@
 Welcome to the be-common wiki!
 
+## Prerequisites
+[개발 환경 세팅 가이드(Ubuntu)](https://github.com/linewalks/be-common/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85-%EA%B0%80%EC%9D%B4%EB%93%9C(Ubuntu))
+
 ## Code Convention
 
 [Code Convention](https://github.com/linewalks/be-common/wiki/Code-Convention)
