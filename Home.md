@@ -20,6 +20,9 @@ Welcome to the be-common wiki!
 
 [HTTP Status Code](https://github.com/linewalks/be-common/wiki/HTTP-Status-Code)
 
+## Test
+[Test Coverage](https://github.com/linewalks/be-common/wiki/Test-Coverage)
+
 ## ADRs
 * 최신이 위로
 
