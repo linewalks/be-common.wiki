@@ -26,6 +26,8 @@ Welcome to the be-common wiki!
 ## ADRs
 * 최신이 위로
 
+[[Accepted] Flask 2.0 업데이트](https://github.com/linewalks/be-common/wiki/%5BADR%5D%5BAccepted%5D-Flask-2.0-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
+
 [[Accepted] API 설정 파일 Naming Convention](https://github.com/linewalks/be-common/wiki/%5BADR%5D%5BAccepted%5D-API-%EC%84%A4%EC%A0%95-%ED%8C%8C%EC%9D%BC-Naming-Convention)
 
 [[Rejected] 모든 indenting에 대해 2 space indent 적용](https://github.com/linewalks/be-common/wiki/%5BADR%5D%5BRejected%5D-%EB%AA%A8%EB%93%A0-indenting%EC%97%90-%EB%8C%80%ED%95%B4-2-space-indent-%EC%A0%81%EC%9A%A9)
