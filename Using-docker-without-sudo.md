@@ -12,9 +12,9 @@ snap으로 docker를 설치한 경우에는 다음을 따르면 됩니다.
 
 reference : https://snapcraft.io/docker
 ```
-sudo addgroup --system docker
-sudo adduser $USER docker
-newgrp docker
-sudo snap disable docker
-sudo snap enable docker
+$ sudo addgroup --system docker
+$ sudo adduser $USER docker
+$ newgrp docker
+$ sudo snap disable docker
+$ sudo snap enable docker
 ```
