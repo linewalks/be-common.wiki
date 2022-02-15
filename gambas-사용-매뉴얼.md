@@ -24,7 +24,7 @@
   target.cfg에서 누락된 `MY_DINNER` key로 인해, gambas를 이용하면 다음의 에러를 확인하실 수 있습니다.
 
   ```
-  KeyError: 'MY_DINNER not in main/cdmapi.cfg'
+  KeyError: 'MY_DINNER not in target.cfg'
   ```
 
 ## local
