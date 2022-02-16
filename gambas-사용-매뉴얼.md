@@ -1,5 +1,3 @@
-# gambas 사용 매뉴얼
-
 ## 개요
 
 - gambas는 configuration을 정의한 cfg, json 등의 key가 올바르게 포함이 되었는지 확인을 하기 위한 package입니다.
