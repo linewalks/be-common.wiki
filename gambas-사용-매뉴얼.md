@@ -48,9 +48,12 @@
 ```dockerfile
 FROM brunneis/python:3.8.6-ubuntu
 
-# .. blah blah ..
+# .. download and set environment of linux os ..
 
 RUN python3 -m pip install --upgrade pip && python3 -m pip install gambas==0.0.3
+
+# .. download clue repository and set config and run the project
+
 RUN gambas -d main/clue_api.default.cfg -t main/clue_api.cfg
 ```
 
