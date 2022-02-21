@@ -44,7 +44,7 @@
 - Dockerfile에서 gambas를 이용하여 key validation을 합니다.
   - build test하는 과정에서 key가 누락되면 KeyError가 납니다. 
 - ex) Dockerfile_api
-  - Dockerfile에는 layer의 개념에 따라 재 build시 caching data를 쓰기 때문에 예시의 순서를 권장합니다.
+  - Dockerfile에는 layer의 개념이 있으며, 이에 따라 재build시 caching data를 쓰기 때문에 예시의 순서를 권장합니다.
 ```dockerfile
 FROM brunneis/python:3.8.6-ubuntu
 
