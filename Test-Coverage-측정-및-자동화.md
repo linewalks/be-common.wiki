@@ -1,4 +1,7 @@
-
+# 브랜치 테스트 방법
+```
+pytest -sv --cov ./main --cov-report html --cov-branch
+```
 
 # Jenkins Test Coverage 자동화 방법
 ex) clue-connect
