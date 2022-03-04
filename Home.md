@@ -21,7 +21,7 @@ Welcome to the be-common wiki!
 [HTTP Status Code](https://github.com/linewalks/be-common/wiki/HTTP-Status-Code)
 
 ## Test
-[Test Coverage](https://github.com/linewalks/be-common/wiki/Test-Coverage)
+[Test Coverage 측정 및 자동화](https://github.com/linewalks/be-common/wiki/Test-Coverage-%EC%B8%A1%EC%A0%95-%EB%B0%8F-%EC%9E%90%EB%8F%99%ED%99%94)
 
 ## ADRs
 * 최신이 위로
