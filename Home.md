@@ -25,7 +25,9 @@ Welcome to the be-common wiki!
 
 ## ADRs
 * 최신이 위로
-[[Accepted] clue 서버간 통신 방법](https://github.com/linewalks/be-common/wiki/%5BADR%5D%5BAccepted%5D-clue-%EC%84%9C%EB%B2%84%EA%B0%84-%ED%86%B5%EC%8B%A0-%EB%B0%A9%EB%B2%95-%EA%B2%B0%EC%A0%95)
+
+[[Accepted] clue 서버간 통신 방법]](https://github.com/linewalks/be-common/wiki/%5BADR%5D%5BAccepted%5D-clue-%EC%84%9C%EB%B2%84%EA%B0%84-%ED%86%B5%EC%8B%A0-%EB%B0%A9%EB%B2%95-%EA%B2%B0%EC%A0%95)
+
 [[Accepted] List, Dict 등의 자료구조 타입의 변수명 작성 Convention](https://github.com/linewalks/be-common/wiki/%5BADR%5D%5BAccepted%5D-List,-Dict-%EB%93%B1%EC%9D%98-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0-%ED%83%80%EC%9E%85%EC%9D%98-%EB%B3%80%EC%88%98%EB%AA%85-%EC%9E%91%EC%84%B1-Convention)
 
 [[Accepted] Flask 2.0 업데이트](https://github.com/linewalks/be-common/wiki/%5BADR%5D%5BAccepted%5D-Flask-2.0-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
