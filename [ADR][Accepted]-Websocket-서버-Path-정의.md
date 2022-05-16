@@ -12,7 +12,7 @@ Accepted
 ### Decision
 
 - FE - BE간 실시간 통신 ws 서버의 Path는 /ws-{repo명}으로 한다.
-- 서버간 통신용 ws 서버의 Path는 /ws-{repo명}으로 한다.
+- 서버간 통신용 ws 서버의 Path는 /s2s-{repo명}으로 한다.
 - 이때 repo명은 ws 서버를 실행하는 api repo의 이름을 말한다.
 
 
